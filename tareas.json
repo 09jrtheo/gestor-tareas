@@ -1,0 +1,10 @@
+[
+    {
+        "id": 1,
+        "titulo": "Reporte de Programacion",
+        "descripcion": "Entregar Reporte antes del Viernes",
+        "fecha_vencimiento": "15/02/2026",
+        "completada": false,
+        "fecha_creacion": "2026-02-15 20:25:35"
+    }
+]
